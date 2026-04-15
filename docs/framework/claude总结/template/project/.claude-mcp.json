@@ -1,0 +1,47 @@
+{
+  "servers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem"],
+      "env": {
+        "HOME": process.env.HOME
+      }
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": process.env.BRAVE_API_KEY || "your-api-key"
+      }
+    },
+    "github": {
+      "command": "node",
+      "args": ["./mcp-servers/github.js"],
+      "env": {
+        "GITHUB_TOKEN": process.env.GITHUB_TOKEN
+      }
+    },
+    "database": {
+      "command": "node",
+      "args": ["./mcp-servers/database.js"],
+      "env": {
+        "DB_URL": process.env.DB_URL,
+        "DB_NAME": process.env.DB_NAME
+      }
+    },
+    "react-devtools": {
+      "command": "node",
+      "args": ["./mcp-servers/react-devtools.js"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    },
+    "performance": {
+      "command": "node",
+      "args": ["./mcp-servers/performance.js"],
+      "env": {
+        "PROJECT_ROOT": process.cwd()
+      }
+    }
+  }
+}

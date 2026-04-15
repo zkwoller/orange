@@ -1,0 +1,85 @@
+{
+  "name": "中国前端开发工程师",
+  "version": "2.0.0",
+  "timezone": "Asia/Shanghai",
+  "language": "zh-CN",
+  "locale": "zh-CN",
+  "preferences": {
+    "codeStyle": "prettier",
+    "typescript": {
+      "strict": true,
+      "noImplicitAny": true,
+      "strictNullChecks": true
+    },
+    "useAsyncAwait": true,
+    "componentLibrary": "antd-pro",
+    "preferredTools": {
+      "packageManager": "npm",
+      "buildTool": "umi",
+      "testingFramework": "jest",
+      "cssProcessor": "less",
+      "gitTool": "git"
+    },
+    "editor": {
+      "indentSize": 2,
+      "tabSize": 2,
+      "insertSpaces": true,
+      "lineBreak": "lf"
+    },
+    "features": {
+      "autoImport": true,
+      "autoComplete": true,
+      "codeLens": true,
+      "formatOnSave": true
+    }
+  },
+  "rules": {
+    "security": {
+      "xssPrevention": true,
+      "sqlInjectionPrevention": true,
+      "csrfProtection": true,
+      "inputValidation": true,
+      "escapeHtml": true
+    },
+    "performance": {
+      "useMemoHook": true,
+      "useCallbackHook": true,
+      "codeSplitting": true,
+      "lazyLoading": true,
+      "imageOptimization": true,
+      "bundleAnalysis": true
+    },
+    "bestPractices": {
+      "errorBoundaries": true,
+      "properStateManagement": true,
+      "accessibility": true,
+      "responsiveDesign": true,
+      "typescriptUsage": true,
+      "componentStructure": true
+    },
+    "codeQuality": {
+      "maxLineLength": 120,
+      "noConsoleInProduction": true,
+      "noDebuggerInProduction": true,
+      "requireJSDoc": true,
+      "enforceNamingConventions": true
+    }
+  },
+  "shortcuts": {
+    "createComponent": "/component",
+    "createApi": "/api",
+    "createTest": "/test",
+    "build": "/umi build",
+    "dev": "/umi dev"
+  },
+  "memory": {
+    "enabled": true,
+    "autoSave": true,
+    "maxSize": "100MB",
+    "retentionDays": 365
+  },
+  "agents": {
+    "default": "react-explore",
+    "preferred": ["react-explore", "umi-architect", "antd-specialist"]
+  }
+}

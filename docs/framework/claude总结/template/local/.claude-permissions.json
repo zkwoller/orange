@@ -1,0 +1,117 @@
+{
+  "version": "2.0.0",
+  "functions": {
+    "read": "allow",
+    "write": "allow",
+    "edit": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "search": "allow",
+    "bash": "allow-with-approval",
+    "delete": "allow-with-approval",
+    "task": "allow",
+    "memory": "allow",
+    "skill": "allow"
+  },
+  "files": {
+    "allowedPatterns": [
+      "**/*.{ts,tsx,js,jsx,json,md,yml,yaml,less,css,scss}",
+      "**/package.json",
+      "**/tsconfig.json",
+      "**/.eslintrc*",
+      "**/.prettierrc*",
+      "**/config/**",
+      "**/.umirc*",
+      "**/.env*",
+      "**/README*"
+    ],
+    "blockedPatterns": [
+      "node_modules/**",
+      "dist/**",
+      "build/**",
+      ".git/**",
+      ".next/**",
+      ".DS_Store",
+      "*.log",
+      "*.tmp",
+      "coverage/**"
+    ],
+    "readonlyPatterns": [
+      "**/node_modules/**",
+      "**/.git/**",
+      "**/dist/**",
+      "**/build/**"
+    ],
+    "requireApprovalPatterns": [
+      "**/*.env*",
+      "**/config/**",
+      "**/src/**/*.test.ts",
+      "**/src/**/*.spec.ts"
+    ]
+  },
+  "commands": {
+    "allowed": [
+      "npm install",
+      "npm run build",
+      "npm run test",
+      "npm run lint",
+      "npm run type-check",
+      "git add",
+      "git commit",
+      "git push",
+      "git status",
+      "git log",
+      "ls",
+      "pwd",
+      "cd"
+    ],
+    "requireApproval": [
+      "rm -rf",
+      "git reset --hard",
+      "git checkout",
+      "git branch -D",
+      "npm install --force",
+      "rm -rf node_modules",
+      "process.exit"
+    ],
+    "blocked": [
+      "rm -rf /*",
+      "del /f /s /q",
+      "format",
+      "shutdown",
+      "reboot"
+    ]
+  },
+  "mcp": {
+    "allowedServers": [
+      "filesystem",
+      "brave-search",
+      "github",
+      "react-devtools",
+      "performance"
+    ],
+    "requireApproval": [
+      "database",
+      "production-deploy"
+    ]
+  },
+  "memory": {
+    "read": "allow",
+    "write": "allow",
+    "delete": "allow-with-approval"
+  },
+  "skills": {
+    "allowed": [
+      "/umi",
+      "/antd",
+      "/code",
+      "/git",
+      "/test"
+    ],
+    "requireApproval": [
+      "/deploy",
+      "/database",
+      "/system"
+    ]
+  }
+}
