@@ -1,12 +1,12 @@
 ---
 nav:
-  title: AI
-  order: 2
+  title: claude
+  order: 3
 group: 基础
 order: 1
 toc: content
 ---
-# 如何利用 Claude Code 进行高效开发
+# Claude Code
 
 ## 一、基础准备（一次性设置）
 

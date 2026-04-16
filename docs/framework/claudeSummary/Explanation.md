@@ -1,4 +1,10 @@
-# Prompt、Agent、Function Call、Skill、MCP、Knowledge、Rules、Memory 概念详解
+---
+group: 基础
+order: 2
+toc: content
+---
+
+# 概念详解
 
 ## 一、核心概念详解
 

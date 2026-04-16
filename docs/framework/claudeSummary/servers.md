@@ -1,4 +1,12 @@
-# Services 接口使用文档
+---
+nav:
+  title: claude
+  order: 3
+group: 基础
+order: 5
+toc: content
+---
+# 接口使用文档
 
 ## 基础信息
 - **项目**: gcc-web-v2

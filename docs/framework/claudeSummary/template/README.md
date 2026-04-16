@@ -1,4 +1,9 @@
-# Claude Code 完整配置模板
+---
+group: 配置
+order: 2
+toc: content
+---
+# Claude Code 配置模板
 
 ## 概述
 

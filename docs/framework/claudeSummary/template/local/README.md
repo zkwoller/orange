@@ -1,3 +1,8 @@
+---
+group: 配置
+order: 1
+toc: content
+---
 # Claude Code 本地配置
 
 ## 说明

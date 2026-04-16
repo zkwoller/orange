@@ -1,8 +1,5 @@
 ---
-nav:
-  title: node
-  order: 10
-group: 基础
+group: node
 toc: content
 ---
 

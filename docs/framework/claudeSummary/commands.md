@@ -1,4 +1,9 @@
-# Claude Code 常用命令
+---
+group: 基础
+order: 2
+toc: content
+---
+# 常用命令
 
 ## 基本命令
 
